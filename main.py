@@ -1,7 +1,6 @@
 from js import Element
 
 def generate_message():
-    # Get input values
     name = Element("name").element.value
     age = Element("age").element.value
     school = Element("school").element.value
@@ -16,3 +15,4 @@ def generate_message():
    
 
     Element("output").element.innerText = message
+
