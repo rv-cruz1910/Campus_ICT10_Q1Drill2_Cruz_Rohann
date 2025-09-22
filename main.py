@@ -6,12 +6,13 @@ def generate_message():
     age = Element("age").element.value
     school = Element("school").element.value
 
-    # Build the message without f-strings
+    
     message = "Student Profile:\n"
     message += "Name   : " + name + "\n"
     message += "Age    : " + age + "\n"
     message += "School : " + school + "\n\n"
     message += "Thank you, " + name + "! Welcome aboard."
 
-    # Output message
+   
+
     Element("output").element.innerText = message
